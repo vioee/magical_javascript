@@ -1,4 +1,4 @@
-# gaussian
+# hazard
 
 [![github actions][actions-image]][actions-url]
 [![coverage][codecov-image]][codecov-url]
