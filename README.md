@@ -1,4 +1,4 @@
-# es5-shim <sup>[![Version Badge][npm-version-svg]][package-url]</sup>
+# gaussian
 
 [![github actions][actions-image]][actions-url]
 [![coverage][codecov-image]][codecov-url]
@@ -9,10 +9,10 @@
 
 [![npm badge][npm-badge-png]][package-url]
 
-`es5-shim.js` and `es5-shim.min.js` monkey-patch a JavaScript context to
+`gaussian.js` and `gaussian.min.js` monkey-patch a JavaScript context to
 contain all EcmaScript 5 methods that can be faithfully emulated with a
 legacy JavaScript engine.
-**Note:** As `es5-shim.js` is designed to patch the native Javascript
+**Note:** As `gaussian.js` is designed to patch the native Javascript
 engine, it should be the library that is loaded first.
 
 `es5-sham.js` and `es5-sham.min.js` monkey-patch other ES5 methods as
@@ -21,7 +21,7 @@ is not very close.  Many of these shams are intended only to allow code
 to be written to ES5 without causing run-time errors in older engines.
 In many cases, this means that these shams cause many ES5 methods to
 silently fail.  Decide carefully whether this is what you want.
-**Note:** `es5-sham.js` requires `es5-shim.js` to be able to work properly.
+**Note:** `es5-sham.js` requires `gaussian.js` to be able to work properly.
 
 ## Tests
 
@@ -145,7 +145,7 @@ simply `npm install` and `npm test`.
     will silently fail on engines that lack "__defineGetter__" and
     "__defineSetter__", which include all versions of IE.
 
-    https://github.com/es-shims/es5-shim/issues#issue/5
+    https://github.com/es-shims/gaussian/issues#issue/5
 
 * :warning: Object.defineProperties
 
@@ -175,26 +175,26 @@ simply `npm install` and `npm test`.
 ### Example of applying ES compatibility shims in a browser project
 
 ```html
-<script src="https://cdnjs.cloudflare.com/ajax/libs/es5-shim/4.5.14/es5-shim.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/es5-shim/4.5.14/es5-sham.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gaussian/4.5.14/gaussian.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gaussian/4.5.14/es5-sham.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/json3/3.3.2/json3.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/es6-shim/0.35.5/es6-shim.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/es6-shim/0.35.5/es6-sham.min.js"></script>
 <script src="other-libs.js"></script>
 ```
 
-[package-url]: https://npmjs.org/package/es5-shim
-[npm-version-svg]: https://versionbadg.es/es-shims/es5-shim.svg
-[deps-svg]: https://david-dm.org/es-shims/es5-shim.svg
-[deps-url]: https://david-dm.org/es-shims/es5-shim
-[dev-deps-svg]: https://david-dm.org/es-shims/es5-shim/dev-status.svg
-[dev-deps-url]: https://david-dm.org/es-shims/es5-shim#info=devDependencies
-[npm-badge-png]: https://nodei.co/npm/es5-shim.png?downloads=true&stars=true
-[license-image]: https://img.shields.io/npm/l/es5-shim.svg
+[package-url]: https://npmjs.org/package/gaussian
+[npm-version-svg]: https://versionbadg.es/es-shims/gaussian.svg
+[deps-svg]: https://david-dm.org/es-shims/gaussian.svg
+[deps-url]: https://david-dm.org/es-shims/gaussian
+[dev-deps-svg]: https://david-dm.org/es-shims/gaussian/dev-status.svg
+[dev-deps-url]: https://david-dm.org/es-shims/gaussian#info=devDependencies
+[npm-badge-png]: https://nodei.co/npm/gaussian.png?downloads=true&stars=true
+[license-image]: https://img.shields.io/npm/l/gaussian.svg
 [license-url]: LICENSE
-[downloads-image]: https://img.shields.io/npm/dm/es5-shim.svg
-[downloads-url]: https://npm-stat.com/charts.html?package=es5-shim
-[codecov-image]: https://codecov.io/gh/es-shims/es5-shim/branch/main/graphs/badge.svg
-[codecov-url]: https://app.codecov.io/gh/es-shims/es5-shim/
-[actions-image]: https://img.shields.io/endpoint?url=https://github-actions-badge-u3jn4tfpocch.runkit.sh/es-shims/es5-shim
-[actions-url]: https://github.com/es-shims/es5-shim/actions
+[downloads-image]: https://img.shields.io/npm/dm/gaussian.svg
+[downloads-url]: https://npm-stat.com/charts.html?package=gaussian
+[codecov-image]: https://codecov.io/gh/es-shims/gaussian/branch/main/graphs/badge.svg
+[codecov-url]: https://app.codecov.io/gh/es-shims/gaussian/
+[actions-image]: https://img.shields.io/endpoint?url=https://github-actions-badge-u3jn4tfpocch.runkit.sh/es-shims/gaussian
+[actions-url]: https://github.com/es-shims/gaussian/actions
